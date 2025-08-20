@@ -1,0 +1,94 @@
+header {
+  background-color: #2c3e50; 
+  padding: 20px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /
+}
+nav ul {
+  list-style: none; 
+  display: flex; 
+  justify-content: center; 
+  gap: 30px; 
+  margin: 0;
+  padding: 0;
+}
+
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 10px 15px;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 5px;
+}
+
+nav ul li a:hover {
+  background-color: #1abc9c;
+  color: #ffffff;
+
+}
+
+body{
+  align-items: center;
+  justify-content: center;
+  
+}
+
+h2 {
+  color: #026dd8;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bolder; 
+  padding: 20PX 80px;
+  text-align: CENTER;
+
+
+}
+
+main{
+  padding: 50px 60px;
+  
+}
+
+form{
+  padding: 30px 60px;
+  background-color: rgb(206, 245, 232) ;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  border-radius: 30px;
+  text-align: center;
+  width: auto;
+  border-left: 8px solid #1abc9c;
+
+}
+
+.mapa{
+  padding: 50px 50px;
+  border-radius: 30px;
+  text-align: center;
+}
+
+
+footer {
+  background-color: #2c3e50;        
+  color: white;                     
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.containerrr {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  
+}
+
+
+footer p {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #ccc;
+}
